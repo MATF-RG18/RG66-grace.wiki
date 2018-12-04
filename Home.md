@@ -5,3 +5,6 @@ Nedelja 2 :
 
 Nedelja 3 : 
    Dodato generisanje prepreke na nekoj od mogucih random pozicija koja se krece ka igracu koji treba da je izbegava
+
+Nedelja 4 : 
+   Napravnjen infinite runner i basic algoritmi kolalizije
