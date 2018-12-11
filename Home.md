@@ -8,5 +8,6 @@ Nedelja 3 :
 
 Nedelja 4 : 
    Napravnjen infinite runner i basic algoritmi kolalizije
+
 Nedelja 5 : 
    Napravljen random talas, zavistan od sinusoide i igrac koji surfuje po njemu
